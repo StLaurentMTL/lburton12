@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: PXL_20260820_101608437.MP.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Chicago, IL</p>
